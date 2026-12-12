@@ -2,7 +2,7 @@
 
 # Hi, I'm Bassem Jamal 👋
 
-### Cloud DevSecOps Engineer · SRE · Cloud Architect
+### DevSecOps Engineer · SRE · Cloud Architect
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=DevOps+Engineer+%7C+CI%2FCD+%26+Infrastructure+as+Code;Backend+Engineer+%7C+Node.js+%2F+Java+%2F+Python;Cloud+Architect+%7C+AWS+%2F+Azure+%2F+GCP;Building+scalable%2C+resilient%2C+automated+systems." alt="Typing SVG" />
 
